@@ -1,0 +1,44 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: beige;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    border-radius: 5%;
+    margin-top: 10px;
+    width: 50%;
+    height: 50%;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+p{
+    margin: 1px 0;
+}
+
+a{
+    color: rgb(91, 58, 131);
+    text-decoration: none;
+    font-weight: bold;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    background-color: black;
+    color: aliceblue;
+}
+
+ul {
+    list-style: none;
+}
+
+.up {
+    display: flex; 
+    align-items: center; 
+    gap: 20px
+}
